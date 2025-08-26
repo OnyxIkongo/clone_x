@@ -87,3 +87,120 @@
         </div>
     </footer>
 </div>
+<!-- zone timeline(profils) -->
+<section id="contenu-timeline" class="hidden justify-center bg-gray-100 min-h-screen">
+    <div class="container flex mt-5">
+        <div class="w-1/6 mx-8">
+            <div class="flex flex-col justify-center items-center">
+                <button class="flex items-center justify-center w-full mb-4">
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\x-logo-fill.svg" class="w-8 h-8" alt="Logo X">
+                </button>
+                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\house-fill.svg" class="w-5 h-5 mr-2" alt="HOME">
+                    
+                </button>
+                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\magnifying-glass.svg" class="w-5 h-5 mr-2" alt="Explore">
+                    
+                </button>
+                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\bell-simple-fill.svg" class="w-5 h-5 mr-2" alt="Notifications">
+                    
+                </button>
+                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\envelope-simple.svg" class="w-5 h-5 mr-2" alt="Messages">
+                    
+                </button>
+                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\images.png" class="w-5 h-5 mr-2" alt="Profil">
+                    
+                </button>
+                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\user-fill.svg" class="w-5 h-5 mr-2" alt="Plus">
+                    
+                </button>
+                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\dots-three-circle.svg" class="w-5 h-5 mr-2" alt="Plus">
+                    
+                </button>
+                <button id="bouton-afficher-modal-deconnexion" class="flex items-center justify-center bg-transparent rounded-full mt-20 cursor-pointer">
+                    <span id="nom-utilisateur-deconnexion" class="mr-4 font-bold text-base"></span>
+                    <img id="avatar-deconnexion" class="w-10 h-10 rounded-full" src="" alt="Avatar de l'utilisateur">
+                </button>
+            </div>
+        </div>
+
+        <div class="w-1/2 p-4 flex flex-col border-r border-gray-300">
+            <div class="flex border-b border-gray-200 pb-2 mb-2">
+                <div class="flex-1 p-2">
+                    <h2 class="text-md font-bold flex justify-center">Zone Pour Vous</h2>
+                </div>
+                <div class="flex-1 p-2">
+                    <h2 class="text-md font-bold flex justify-center">Zone Following</h2>
+                </div>
+            </div>
+            <form id="formulaire-nouveau-tweet" class="p-2 mb-2 relative bg-gray-100">
+                <div class="flex items-start mb-4">
+                    <img id="avatar-formulaire-tweet" src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Profile_icon.svg" class="w-10 h-10 rounded-full mr-2" alt="Avatar de l'utilisateur">
+                    <textarea id="entree-tweet" name="quoi-de-neuf" placeholder="Quoi de neuf ?" class="w-full border-none focus:outline-none bg-transparent resize-none"></textarea>
+                </div>
+                <div class="flex justify-between items-center mt-2">
+                    <div class="flex space-x-1">
+                        <label for="entree-fichier" class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200 cursor-pointer">
+                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\image.svg" class="w-4 h-4" alt="Ajouter une image/vidéo">
+                        </label>
+                        <input type="file" id="entree-fichier" class="hidden" accept="image/*,video/*" />
+                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
+                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\gif.svg" class="w-4 h-4" alt="Image">
+                        </button>
+                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
+                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\boules.svg" class="w-4 h-4" alt="Image">
+                        </button>
+                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
+                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\app-window.svg" class="w-4 h-4" alt="Image">
+                        </button>
+                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
+                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\git-pull-request.svg" class="w-4 h-4" alt="Image">
+                        </button>
+                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
+                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\map-pin-line.svg" class="w-4 h-4" alt="Image">
+                        </button>
+                    </div>
+                    <button type="submit" id="soumettre-tweet" class="bg-blue-500 text-white rounded-full px-4 h-8 opacity-50 cursor-not-allowed font-bold" disabled>Poster</button>
+                </div>
+            </form>
+            <div id="liste-tweets" class="flex flex-col space-y-4"></div>
+        </div>
+
+        <div class="w-3/10 p-4">
+            <div class="flex items-center border rounded-full mb-4 w-100">
+                <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\magnifying-glass.svg" class="w-4 h-4 ml-2" alt="Icône de recherche">
+                <input type="text" class="w-full border-0 rounded-full p-2" placeholder="Rechercher...">
+            </div>
+            <div class="rounded-lg border border-gray-200 mb-4 p-4 w-100 bg-gray-100">
+                <h2 class="text-lg font-bold mb-2">S'abonner aux premium</h2>
+                <p class="mb-4">Abonnez-vous pour profiter de nouvelles fonctionnaliter et recevoir une part des revenues si vous respecter les criteres </p>
+                <button class="mt-2 bg-blue-500 text-white rounded-full px-4 h-8">S'abonner</button>
+            </div>
+            <div class="border border-gray-300 rounded-md p-4 mb-4 w-100 bg-gray-100">
+                <h2 class="text-lg font-bold mb-2 inline">Ce qui se passe</h2>
+                <div class="mb-2 flex mt-6 items-center">
+                    <div>
+                        <p>politique.tendances</p>
+                        <h3 class="font-bold">France de macron</h3>
+                        <p>22,8 k publications</p>
+                    </div>
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\dots-three.svg" class="w-8" alt="Image Section 1">
+                </div>
+                <div class="mb-2 flex justify-between items-center">
+                    <div>
+                        <p>tendances</p>
+                        <h3 class="font-bold">Fally ipupa</h3>
+                        <p>100,9 K like</p>
+                    </div>
+                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\dots-three.svg" class="w-8" alt="Image Section 2">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
