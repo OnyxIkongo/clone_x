@@ -204,3 +204,46 @@
         </div>
     </div>
 </section>
+<!-- zone deconnexion -->
+<div id="zone-deconnexion" class="fixed inset-0 bg-black bg-opacity-50 hidden justify-center items-center z-50">
+    <div class="bg-white p-6 rounded-lg shadow-lg w-full max-w-sm relative">
+        <h3 class="text-xl font-bold mb-4 text-center">Options de compte</h3>
+        <button id="bouton-deconnexion" class="bg-red-500 text-white py-2 rounded-full w-full font-bold mb-2">Se déconnecter</button>
+        <button id="bouton-changer-compte" class="border border-black text-black py-2 rounded-full w-full font-bold">Changer de compte</button>
+    </div>
+</div>
+<!-- zone de l'hautentification -->
+<div id="zone-authentification" class="fixed inset-0 bg-black bg-opacity-50 hidden justify-center items-center z-50">
+    <div class="bg-white p-6 rounded-lg shadow-lg w-full max-w-md relative">
+        <button id="fermer-modal" class="absolute top-4 left-4 text-gray-500 hover:text-black">X</button>
+        
+        <form id="formulaire-connexion">
+            <div class="flex justify-center items-center mb-4">
+                <img src="img/x-logo-fill.svg" alt="icone x" class="mx-auto h-12 w-12"> 
+            </div>
+            <h2 class="text-2xl text-center font-bold mb-4">Se connecter</h2>
+            <div class="flex flex-col">
+                <input type="email" id="email-connexion" placeholder="Email" class="border p-2 mb-2 rounded" required>
+                <input type="password" id="mot-de-passe-connexion" placeholder="Mot de passe" class="border p-2 mb-4 rounded" required>
+                <button type="submit" class="bg-black text-white py-2 rounded-full w-full font-bold">Se connecter</button>
+                <p class="text-center mt-4">Vous n'avez pas de compte ? <a href="#" id="lien-vers-inscription" class="text-blue-500 underline">Inscrivez-vous</a></p>
+            </div>
+        </form>
+<form id="formulaire-inscription" class="hidden">
+    <div class="flex justify-center items-center mb-4">
+        <img src="img/x-logo-fill.svg" alt="icone x" class="mx-auto h-12 w-12"> 
+    </div>
+    <h1 class="text-2xl text-center font-bold mb-4">Créer un compte</h1>
+    <div class="flex flex-col">
+        <input type="text" id="nom-inscription" placeholder="Nom et Prénom" class="border p-2 mb-2 rounded" required>
+        <input type="email" id="email-inscription" placeholder="Email" class="border p-2 mb-2 rounded" required>
+        <input type="password" id="mot-de-passe-inscription" placeholder="Mot de passe" class="border p-2 mb-4 rounded" required>
+        <button type="submit" class="bg-blue-500 text-white py-2 rounded-full w-full">Créer un compte</button>
+        <p class="text-center mt-4">Vous avez déjà un compte ? <a href="#" id="lien-vers-connexion" class="text-blue-500 underline">Connectez-vous</a></p>
+    </div>
+</form>
+    </div>
+</div>
+</div>
+</body>
+</html>
