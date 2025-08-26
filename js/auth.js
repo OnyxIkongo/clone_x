@@ -1,4 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
+    // Éléments pour l'authentification
     const zoneAuthentification = document.getElementById("zone-authentification");
     const boutonFermerModal = document.getElementById("fermer-modal");
     const boutonConnexion = document.getElementById("bouton-connexion");
@@ -7,10 +8,17 @@ document.addEventListener("DOMContentLoaded", () => {
     const formulaireInscription = document.getElementById("formulaire-inscription");
     const lienVersInscription = document.getElementById("lien-vers-inscription");
     const lienVersConnexion = document.getElementById("lien-vers-connexion");
+
+    // Éléments pour le menu de déconnexion
     const boutonAfficherZoneDeconnexion = document.getElementById("bouton-afficher-modal-deconnexion");
     const zoneDeconnexion = document.getElementById("zone-deconnexion");
     const boutonDeconnexion = document.getElementById("bouton-deconnexion");
+    const boutonChangerCompte = document.getElementById("bouton-changer-compte");
 
+    /**
+     * Ouvre la fenêtre modale d'authentification.
+     * @param {string} typeFormulaire
+     */
     function ouvrirZoneAuthentification(typeFormulaire = "connexion") {
         zoneAuthentification.classList.remove("hidden");
         zoneAuthentification.classList.add("flex");
@@ -22,17 +30,22 @@ document.addEventListener("DOMContentLoaded", () => {
             formulaireConnexion.classList.add("hidden");
         }
     }
-
     function fermerZoneAuthentification() {
         zoneAuthentification.classList.add("hidden");
         zoneAuthentification.classList.remove("flex");
     }
-
+    function ouvrirZoneDeconnexion() {
+        if (zoneDeconnexion) {
+            zoneDeconnexion.classList.remove("hidden");
+        }
+    }
     function fermerZoneDeconnexion() {
-        zoneDeconnexion.classList.add("hidden");
-        zoneDeconnexion.classList.remove("flex");
+        if (zoneDeconnexion) {
+            zoneDeconnexion.classList.add("hidden");
+        }
     }
 
+    // Gestion des événements pour l'authentification
     if (boutonConnexion) {
         boutonConnexion.addEventListener("click", (e) => {
             e.preventDefault();
@@ -51,6 +64,7 @@ document.addEventListener("DOMContentLoaded", () => {
         boutonFermerModal.addEventListener("click", fermerZoneAuthentification);
     }
 
+    // Fermeture de la popup si on clique en dehors
     zoneAuthentification.addEventListener('click', (e) => {
         if (e.target === zoneAuthentification) {
             fermerZoneAuthentification();
@@ -71,23 +85,24 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    // Gestion des événements pour le menu de déconnexion
     if (boutonAfficherZoneDeconnexion) {
-        boutonAfficherZoneDeconnexion.addEventListener('click', () => {
+        boutonAfficherZoneDeconnexion.addEventListener('click', (e) => {
+            e.stopPropagation();
             if (zoneDeconnexion) {
-                zoneDeconnexion.classList.remove("hidden");
-                zoneDeconnexion.classList.add("flex");
+                zoneDeconnexion.classList.toggle("hidden");
             }
         });
     }
 
-    if (zoneDeconnexion) {
-        zoneDeconnexion.addEventListener('click', (e) => {
-            if (e.target === zoneDeconnexion) {
-                fermerZoneDeconnexion();
-            }
-        });
-    }
+    // Fermeture du menu de déconnexion si on clique en dehors
+    document.addEventListener("click", (e) => {
+        if (zoneDeconnexion && !zoneDeconnexion.contains(e.target) && boutonAfficherZoneDeconnexion && !boutonAfficherZoneDeconnexion.contains(e.target)) {
+            fermerZoneDeconnexion();
+        }
+    });
 
+    // Déconnexion de l'utilisateur
     if (boutonDeconnexion) {
         boutonDeconnexion.addEventListener("click", () => {
             localStorage.removeItem("utilisateurConnecte");
@@ -96,6 +111,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    // Connexion avec le formulaire
     if (formulaireConnexion) {
         formulaireConnexion.addEventListener("submit", async (e) => {
             e.preventDefault();
@@ -109,7 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (utilisateur) {
                     localStorage.setItem("utilisateurConnecte", JSON.stringify(utilisateur));
                     fermerZoneAuthentification();
-                    window.verifierUtilisateurConnecte(); // Appel de la fonction de main.js
+                    window.verifierUtilisateurConnecte();
                 } else {
                     alert("Email ou mot de passe incorrect.");
                 }
@@ -120,6 +136,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    // Inscription avec le formulaire
     if (formulaireInscription) {
         formulaireInscription.addEventListener("submit", async (e) => {
             e.preventDefault();
@@ -157,7 +174,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 const utilisateurCree = await reponsePost.json();
                 localStorage.setItem("utilisateurConnecte", JSON.stringify(utilisateurCree));
                 fermerZoneAuthentification();
-                window.verifierUtilisateurConnecte(); // Appel de la fonction de main.js
+                window.verifierUtilisateurConnecte();
             } catch (erreur) {
                 console.error(erreur);
                 alert("Erreur lors de la création du compte.");

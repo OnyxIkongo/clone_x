@@ -5,245 +5,222 @@
     <title>Clone X</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.tailwindcss.com"></script>
-     <script src="js/main.js" defer></script>
-     <script src="js/auth.js" defer></script>
-     <script src="js/tweet.js" defer></script>
-</head>
-<body>
-<!-- zone d'acceuille -->
-<section id="contenu-accueil" class="flex justify-between items-start">
-    <div class="flex  justify-center items-center m-8 ...  w-1/1 h-full">
-        <img src="img/x-logo-fill.svg" alt="X" class="  h-96">
-    </div>
-    <div class="w-1/2">
-        <h1 class="text-7xl font-bold">Ça se passe maintenants</h1>
-        <h2 class="text-4xl mt-10 font-bold">Inscrivez-vous.</h2>
-        <form class="mt-8 space-y-4">
-            <button class="border border-black rounded-full font-bold py-2 w-80 flex items-center justify-center">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" class="w-6 h-6 mr-2"> S'inscrire avec Google
-            </button>
-            <button class="border border-black rounded-full py-2 font-bold w-80 flex items-center justify-center">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" class="w-6 h-6 mr-2"> S'inscrire avec Apple
-            </button>
-            <div class="flex items-center my-4 w-80">
-                <div class="flex-grow border-t border-gray-500"></div>
-                <span class="mx-4 font-bold">OU</span>
-                <div class="flex-grow border-t border-gray-500"></div>
-            </div>
-            <button id="bouton-creer-compte" class="bg-black text-white font-bold rounded-full py-2 w-80">
-                Créer un compte
-            </button>
-            <div class="w-full">
-                <p class="text-xs">
-                    En vous inscrivant ici, vous acceptez les
-                    <a href="#" class="text-blue-500 underline">conditions d'utilisation</a>.
-                </p>
-                <p class="text-xs">
-                    Et la
-                    <a href="#" class="text-blue-500 underline">politique de confidentialité</a>.
-                </p>
-                <p class="text-xs">
-                    Notamment l'
-                    <a href="#" class="text-blue-500 underline">utilisation des cookies</a>.
-                </p>
-            </div>
-        </form>
-        <div class="mt-20 ">
-            <h3 class="text-lg font-bold">Vous avez déjà un compte ?</h3>
-            <button id="bouton-connexion" class="border border-black rounded-full mt-5 py-2 w-80 flex items-center justify-center">
-                <p class="font-bold">Se connecter</p>
-            </button>
-            <button class="font-bold border border-black rounded-full py-2 mt-5 w-80 flex items-center justify-center">
-                <img src="img/images.png" class="w-6 h-6 mr-2"> Télécharger Grok
-            </button>
-        </div>
-    </div>
-</section>
 
-<div class="mt-10" id="pied-de-page-accueil">
-    <footer class="flex flex-wrap mt-10 justify-center w-full">
-        <div class="flex flex-wrap justify-center w-full mb-5">
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">A propos</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Télécharger l'application x</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Grok</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Centre d'assistances</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Conditions d'utilisation</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Politique de confidentialité</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Accessibilité</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Sécurité</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Carrières</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Publicité</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Développeurs</a>
+</head>
+<body class="bg-white">
+
+<section id="contenu-accueil" class="flex flex-col justify-between items-center min-h-screen w-full p-4">
+    <div class="flex flex-col md:flex-row justify-center items-center w-full">
+        <div class="flex-1 flex justify-center items-center w-full md:w-1/2 mb-8 md:mb-0">
+            <img src="img/x-logo-fill.svg" alt="X" class="h-40 md:h-80 lg:h-96">
         </div>
+        <div class="flex-1 p-8 w-full md:w-1/2">
+            <h1 class="text-4xl md:text-5xl lg:text-7xl font-bold text-black">Ça se passe maintenant</h1>
+            <h2 class="text-xl md:text-3xl lg:text-4xl mt-4 font-bold text-black">Inscrivez-vous.</h2>
+            <form class="mt-6 space-y-3">
+                <button class="border border-gray-300 rounded-full font-bold py-2 w-full max-w-xs flex items-center justify-center hover:bg-gray-100 transition-colors">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" class="w-6 h-6 mr-2"> S'inscrire avec Google
+                </button>
+                <button class="border border-gray-300 rounded-full py-2 font-bold w-full max-w-xs flex items-center justify-center hover:bg-gray-100 transition-colors">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" class="w-6 h-6 mr-2"> S'inscrire avec Apple
+                </button>
+                <div class="flex items-center my-4 w-full max-w-xs">
+                    <div class="flex-grow border-t border-gray-400"></div>
+                    <span class="mx-4 font-bold text-gray-600">OU</span>
+                    <div class="flex-grow border-t border-gray-400"></div>
+                </div>
+                <button id="bouton-creer-compte" class="bg-blue-500 text-white font-bold rounded-full py-2 w-full max-w-xs hover:bg-blue-600 transition-colors">
+                    Créer un compte
+                </button>
+                <div class="w-full max-w-xs text-sm text-gray-600">
+                    <p>
+                        En vous inscrivant ici, vous acceptez les
+                        <a href="#" class="text-blue-500 hover:underline">conditions d'utilisation</a>.
+                    </p>
+                    <p>
+                        Et la
+                        <a href="#" class="text-blue-500 hover:underline">politique de confidentialité</a>.
+                    </p>
+                    <p>
+                        Notamment l'
+                        <a href="#" class="text-blue-500 hover:underline">utilisation des cookies</a>.
+                    </p>
+                </div>
+            </form>
+            <div class="mt-6">
+                <h3 class="text-lg font-bold">Vous avez déjà un compte ?</h3>
+                <button id="bouton-connexion" class="border border-gray-300 rounded-full mt-3 py-2 w-full max-w-xs flex items-center justify-center hover:bg-gray-100 transition-colors">
+                    <p class="font-bold">Se connecter</p>
+                </button>
+                <button id="bouton-telecharger-grok" class="border border-gray-300 rounded-full mt-3 py-2 w-full max-w-xs flex items-center justify-center hover:bg-gray-100 transition-colors">
+                    <p class="font-bold">Télécharger Grok</p>
+                </button>
+            </div>
+        </div>
+    </div>
+    <footer id="pied-de-page-accueil" class="bg-white p-4 w-full">
         <div class="flex flex-wrap justify-center w-full">
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Retour</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Nous contacter</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">FAQ</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Blog</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Événements</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Soutien</a>
-             <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Événements</a>
-            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">x corps@2025</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">À propos</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Télécharger l'application X</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Grok</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Centre d'assistance</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Conditions d'utilisation</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Politique de confidentialité</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Accessibilité</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Sécurité</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Carrières</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Publicité</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Développeurs</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Retour</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Nous contacter</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">FAQ</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Blog</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Événements</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Soutien</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">Événements</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-gray-300 last:border-0 hover:text-blue-500 transition-colors">x corps@2025</a>
         </div>
     </footer>
-</div>
-<!-- zone timeline(profils) -->
-<section id="contenu-timeline" class="hidden justify-center bg-gray-100 min-h-screen">
-    <div class="container flex mt-5">
-        <div class="w-1/6 mx-8">
-            <div class="flex flex-col justify-center items-center">
-                <button class="flex items-center justify-center w-full mb-4">
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\x-logo-fill.svg" class="w-8 h-8" alt="Logo X">
+</section>
+
+<section id="contenu-timeline" class="relative hidden justify-center bg-white min-h-screen">
+    <div class="container flex w-full">
+        <div class="w-3/7 mx-4 flex flex-col items-center pt-2">
+            <button class="flex items-center justify-center w-full mb-6">
+                <img src="./img/x-logo-fill.svg" class="w-8 h-8" alt="Logo X">
+            </button>
+            <button class="flex items-center justify-center rounded-full p-2 w-full mb-6 font-bold text-lg hover:bg-gray-200 transition-colors">
+                <img src="./img/house-fill.svg" class="w-7 h-7" alt="HOME">
+            </button>
+            <button class="flex items-center justify-center rounded-full p-2 w-full mb-6 font-bold text-lg hover:bg-gray-200 transition-colors">
+                <img src="./img/magnifying-glass.svg" class="w-7 h-7" alt="Explore">
+            </button>
+            <button class="flex items-center justify-center rounded-full p-2 w-full mb-6 font-bold text-lg hover:bg-gray-200 transition-colors">
+                <img src="./img/bell-simple-fill.svg" class="w-7 h-7" alt="Notifications">
+            </button>
+            <button class="flex items-center justify-center rounded-full p-2 w-full mb-6 font-bold text-lg hover:bg-gray-200 transition-colors">
+                <img src="./img/envelope-simple.svg" class="w-7 h-7" alt="Messages">
+            </button>
+            <button class="flex items-center justify-center rounded-full p-2 w-full mb-6 font-bold text-lg hover:bg-gray-200 transition-colors">
+                <img src="./img/images.png" class="w-7 h-7" alt="Profil">
+            </button>
+
+            <div class="relative mt-12">
+                <button id="bouton-afficher-modal-deconnexion" class="flex items-center rounded-full p-2 cursor-pointer w-full hover:bg-gray-200 transition-colors">
+                    <img id="avatar-deconnexion" class="w-10 h-10 rounded-full mr-2" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1887&auto=format&fit=crop" alt="Avatar de l'utilisateur">
+                    <span id="nom-utilisateur-deconnexion" class="font-bold text-sm"></span>
                 </button>
-                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\house-fill.svg" class="w-5 h-5 mr-2" alt="HOME">
-                    
-                </button>
-                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\magnifying-glass.svg" class="w-5 h-5 mr-2" alt="Explore">
-                    
-                </button>
-                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\bell-simple-fill.svg" class="w-5 h-5 mr-2" alt="Notifications">
-                    
-                </button>
-                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\envelope-simple.svg" class="w-5 h-5 mr-2" alt="Messages">
-                    
-                </button>
-                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\images.png" class="w-5 h-5 mr-2" alt="Profil">
-                    
-                </button>
-                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\user-fill.svg" class="w-5 h-5 mr-2" alt="Plus">
-                    
-                </button>
-                <button class="flex items-center justify-start bg-transparent rounded-full p-2 w-full mb-2 font-bold text-base">
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\dots-three-circle.svg" class="w-5 h-5 mr-2" alt="Plus">
-                    
-                </button>
-                <button id="bouton-afficher-modal-deconnexion" class="flex items-center justify-center bg-transparent rounded-full mt-20 cursor-pointer">
-                    <span id="nom-utilisateur-deconnexion" class="mr-4 font-bold text-base"></span>
-                    <img id="avatar-deconnexion" class="w-10 h-10 rounded-full" src="" alt="Avatar de l'utilisateur">
-                </button>
+                <div id="zone-deconnexion" class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 w-48 bg-white border border-gray-200 rounded-md shadow-lg hidden z-10">
+                    <button id="bouton-deconnexion" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Se déconnecter</button>
+                    <button id="bouton-changer-compte" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Changer de compte</button>
+                </div>
             </div>
         </div>
 
-        <div class="w-1/2 p-4 flex flex-col border-r border-gray-300">
-            <div class="flex border-b border-gray-200 pb-2 mb-2">
+        <div class="w-3/6 border-l border-r border-gray-100 min-h-screen">
+            <div class="flex border-b border-gray-200">
                 <div class="flex-1 p-2">
-                    <h2 class="text-md font-bold flex justify-center">Zone Pour Vous</h2>
+                    <h2 class="text-md font-bold text-center">Pour vous</h2>
                 </div>
                 <div class="flex-1 p-2">
-                    <h2 class="text-md font-bold flex justify-center">Zone Following</h2>
+                    <h2 class="text-md font-bold text-center">Abonnements</h2>
                 </div>
             </div>
-            <form id="formulaire-nouveau-tweet" class="p-2 mb-2 relative bg-gray-100">
+            <form id="formulaire-nouveau-tweet" class="p-4 border-b border-gray-300">
                 <div class="flex items-start mb-4">
-                    <img id="avatar-formulaire-tweet" src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Profile_icon.svg" class="w-10 h-10 rounded-full mr-2" alt="Avatar de l'utilisateur">
+                    <img id="avatar-formulaire-tweet" class="w-10 h-10 rounded-full mr-2" alt="Votre avatar">
                     <textarea id="entree-tweet" name="quoi-de-neuf" placeholder="Quoi de neuf ?" class="w-full border-none focus:outline-none bg-transparent resize-none"></textarea>
                 </div>
                 <div class="flex justify-between items-center mt-2">
-                    <div class="flex space-x-1">
-                        <label for="entree-fichier" class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200 cursor-pointer">
-                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\image.svg" class="w-4 h-4" alt="Ajouter une image/vidéo">
+                    <div class="flex space-x-2">
+                        <label for="entree-fichier" class="w-8 h-8 rounded-full flex items-center justify-center text-blue-500 cursor-pointer hover:bg-blue-100 transition-colors">
+                            <img src="./img/image.svg" class="w-5 h-5" alt="Ajouter une image/vidéo">
                         </label>
                         <input type="file" id="entree-fichier" class="hidden" accept="image/*,video/*" />
-                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
-                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\gif.svg" class="w-4 h-4" alt="Image">
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-blue-500 hover:bg-blue-100 transition-colors">
+                            <img src="./img/gif.svg" class="w-5 h-5" alt="GIF">
                         </button>
-                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
-                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\boules.svg" class="w-4 h-4" alt="Image">
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-blue-500 hover:bg-blue-100 transition-colors">
+                            <img src="./img/boules.svg" class="w-5 h-5" alt="Sondage">
                         </button>
-                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
-                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\app-window.svg" class="w-4 h-4" alt="Image">
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-blue-500 hover:bg-blue-100 transition-colors">
+                            <img src="./img/app-window.svg" class="w-5 h-5" alt="Fenêtre">
                         </button>
-                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
-                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\git-pull-request.svg" class="w-4 h-4" alt="Image">
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-blue-500 hover:bg-blue-100 transition-colors">
+                            <img src="./img/git-pull-request.svg" class="w-5 h-5" alt="Git Pull Request">
                         </button>
-                        <button class="w-6 h-6 rounded-full flex items-center justify-center bg-blue-200">
-                            <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\map-pin-line.svg" class="w-4 h-4" alt="Image">
+                        <button class="w-8 h-8 rounded-full flex items-center justify-center text-blue-500 hover:bg-blue-100 transition-colors">
+                            <img src="./img/map-pin-line.svg" class="w-5 h-5" alt="Localisation">
                         </button>
                     </div>
-                    <button type="submit" id="soumettre-tweet" class="bg-blue-500 text-white rounded-full px-4 h-8 opacity-50 cursor-not-allowed font-bold" disabled>Poster</button>
+                    <button type="submit" id="soumettre-tweet" class="bg-blue-500 text-white rounded-full px-4 py-2 opacity-50 cursor-not-allowed font-bold">Poster</button>
                 </div>
             </form>
-            <div id="liste-tweets" class="flex flex-col space-y-4"></div>
+            <div id="liste-tweets" class="flex flex-col space-y-4 overflow-y-auto max-h-screen"></div>
         </div>
-
-        <div class="w-3/10 p-4">
-            <div class="flex items-center border rounded-full mb-4 w-100">
-                <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\magnifying-glass.svg" class="w-4 h-4 ml-2" alt="Icône de recherche">
-                <input type="text" class="w-full border-0 rounded-full p-2" placeholder="Rechercher...">
+        <div class="w-2/6 p-4 hidden lg:block">
+            <div class="flex items-center border border-gray-300 rounded-lg rounded-full mb-4 px-4 py-2">
+                <img src="./img/magnifying-glass.svg" class="w-4 h-4 mr-2" alt="Icône de recherche">
+                <input type="text" class="w-full bg-transparent border-0 focus:outline-none" placeholder="Rechercher...">
             </div>
-            <div class="rounded-lg border border-gray-200 mb-4 p-4 w-100 bg-gray-100">
+            <div class="rounded-lg  border border-gray-300 rounded-lg mb-4 p-4">
                 <h2 class="text-lg font-bold mb-2">S'abonner aux premium</h2>
-                <p class="mb-4">Abonnez-vous pour profiter de nouvelles fonctionnaliter et recevoir une part des revenues si vous respecter les criteres </p>
-                <button class="mt-2 bg-blue-500 text-white rounded-full px-4 h-8">S'abonner</button>
+                <p class="mb-4 text-sm">Abonnez-vous pour profiter de nouvelles fonctionnalités et recevoir une part des revenus si vous respectez les critères.</p>
+                <button class="mt-2 bg-blue-500 text-white rounded-full px-4 py-2 font-bold">S'abonner</button>
             </div>
-            <div class="border border-gray-300 rounded-md p-4 mb-4 w-100 bg-gray-100">
-                <h2 class="text-lg font-bold mb-2 inline">Ce qui se passe</h2>
-                <div class="mb-2 flex mt-6 items-center">
+            <div class="border border-gray-300 rounded-lg rounded-lg p-4 mb-4">
+                <h2 class="text-lg font-bold mb-2">Ce qui se passe</h2>
+                <div class="mb-4 flex items-center justify-between">
                     <div>
-                        <p>politique.tendances</p>
-                        <h3 class="font-bold">France de macron</h3>
-                        <p>22,8 k publications</p>
+                        <p class="text-sm text-gray-500">Politique • Tendances</p>
+                        <h3 class="font-bold">France de Macron</h3>
+                        <p class="text-xs text-gray-500">22,8 k publications</p>
                     </div>
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\dots-three.svg" class="w-8" alt="Image Section 1">
+                    <img src="./img/dots-three.svg" class="w-6 h-6" alt="Plus d'options">
                 </div>
-                <div class="mb-2 flex justify-between items-center">
+                <div class="flex items-center justify-between">
                     <div>
-                        <p>tendances</p>
-                        <h3 class="font-bold">Fally ipupa</h3>
-                        <p>100,9 K like</p>
+                        <p class="text-sm text-gray-500">Tendances</p>
+                        <h3 class="font-bold">Fally Ipupa</h3>
+                        <p class="text-xs text-gray-500">100,9 K likes</p>
                     </div>
-                    <img src="c:\Users\glori\OneDrive\Desktop\2025-dev-soir-projet-clone-x-OnyxIkongo\img\dots-three.svg" class="w-8" alt="Image Section 2">
+                    <img src="./img/dots-three.svg" class="w-6 h-6" alt="Plus d'options">
                 </div>
             </div>
         </div>
     </div>
 </section>
-<!-- zone deconnexion -->
-<div id="zone-deconnexion" class="fixed inset-0 bg-black bg-opacity-50 hidden justify-center items-center z-50">
-    <div class="bg-white p-6 rounded-lg shadow-lg w-full max-w-sm relative">
-        <h3 class="text-xl font-bold mb-4 text-center">Options de compte</h3>
-        <button id="bouton-deconnexion" class="bg-red-500 text-white py-2 rounded-full w-full font-bold mb-2">Se déconnecter</button>
-        <button id="bouton-changer-compte" class="border border-black text-black py-2 rounded-full w-full font-bold">Changer de compte</button>
+
+<div id="zone-authentification" class="hidden fixed inset-0 z-50 overflow-auto bg-gray-800 bg-opacity-75 flex items-center justify-center">
+    <div class="bg-white rounded-2xl shadow-xl w-full max-w-sm mx-auto p-6 relative">
+        <button id="fermer-modal" class="absolute top-4 left-4 p-2 rounded-full hover:bg-gray-200 transition-colors">
+            <img src="img/arrow-circle-left.svg" class="w-5 h-5" alt="Fermer">
+        </button>
+        <div id="formulaire-connexion" class="flex flex-col items-center">
+            <img src="img/x-logo-fill.svg" alt="X" class="w-8 h-8 mb-6 mx-auto">
+            <h2 class="text-2xl font-bold mb-6 text-black">Connectez-vous à X</h2>
+            <form class="w-full space-y-4">
+                <input type="text" id="email-connexion" placeholder="Email" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <input type="password" id="mot-de-passe-connexion" placeholder="Mot de passe" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <button type="submit" class="bg-blue-500 text-white font-bold rounded-full py-2 w-full hover:bg-blue-600 transition-colors">Se connecter</button>
+                <p class="text-sm text-gray-600 text-center">Vous n'avez pas de compte ? <a href="#" id="lien-vers-inscription" class="text-blue-500 hover:underline">Inscrivez-vous</a></p>
+            </form>
+        </div>
+        <div id="formulaire-inscription" class="hidden flex-col items-center">
+            <img src="img/x-logo-fill.svg" alt="X" class="w-8 h-8 mb-6 mx-auto">
+            <h2 class="text-2xl font-bold mb-6 text-black">Créez votre compte X</h2>
+            <form class="w-full space-y-4">
+                <input type="text" id="nom-inscription" placeholder="Nom complet" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <input type="email" id="email-inscription" placeholder="Email" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <input type="password" id="mot-de-passe-inscription" placeholder="Mot de passe" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <button type="submit" class="bg-blue-500 text-white font-bold rounded-full py-2 w-full hover:bg-blue-600 transition-colors">S'inscrire</button>
+                <p class="text-sm text-gray-600 text-center">Vous avez déjà un compte ? <a href="#" id="lien-vers-connexion" class="text-blue-500 hover:underline">Connectez-vous</a></p>
+            </form>
+        </div>
     </div>
 </div>
-<!-- zone de l'hautentification -->
-<div id="zone-authentification" class="fixed inset-0 bg-black bg-opacity-50 hidden justify-center items-center z-50">
-    <div class="bg-white p-6 rounded-lg shadow-lg w-full max-w-md relative">
-        <button id="fermer-modal" class="absolute top-4 left-4 text-gray-500 hover:text-black">X</button>
-        
-        <form id="formulaire-connexion">
-            <div class="flex justify-center items-center mb-4">
-                <img src="img/x-logo-fill.svg" alt="icone x" class="mx-auto h-12 w-12"> 
-            </div>
-            <h2 class="text-2xl text-center font-bold mb-4">Se connecter</h2>
-            <div class="flex flex-col">
-                <input type="email" id="email-connexion" placeholder="Email" class="border p-2 mb-2 rounded" required>
-                <input type="password" id="mot-de-passe-connexion" placeholder="Mot de passe" class="border p-2 mb-4 rounded" required>
-                <button type="submit" class="bg-black text-white py-2 rounded-full w-full font-bold">Se connecter</button>
-                <p class="text-center mt-4">Vous n'avez pas de compte ? <a href="#" id="lien-vers-inscription" class="text-blue-500 underline">Inscrivez-vous</a></p>
-            </div>
-        </form>
-<form id="formulaire-inscription" class="hidden">
-    <div class="flex justify-center items-center mb-4">
-        <img src="img/x-logo-fill.svg" alt="icone x" class="mx-auto h-12 w-12"> 
-    </div>
-    <h1 class="text-2xl text-center font-bold mb-4">Créer un compte</h1>
-    <div class="flex flex-col">
-        <input type="text" id="nom-inscription" placeholder="Nom et Prénom" class="border p-2 mb-2 rounded" required>
-        <input type="email" id="email-inscription" placeholder="Email" class="border p-2 mb-2 rounded" required>
-        <input type="password" id="mot-de-passe-inscription" placeholder="Mot de passe" class="border p-2 mb-4 rounded" required>
-        <button type="submit" class="bg-blue-500 text-white py-2 rounded-full w-full">Créer un compte</button>
-        <p class="text-center mt-4">Vous avez déjà un compte ? <a href="#" id="lien-vers-connexion" class="text-blue-500 underline">Connectez-vous</a></p>
-    </div>
-</form>
-    </div>
-</div>
-</div>
+    <script src="js/main.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/tweet.js" defer></script>
 </body>
 </html>
