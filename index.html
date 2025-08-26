@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Clone X</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+     <script src="js/main.js" defer></script>
+     <script src="js/auth.js" defer></script>
+     <script src="js/tweet.js" defer></script>
+</head>
+<body>
+<!-- zone d'acceuille -->
+<section id="contenu-accueil" class="flex justify-between items-start">
+    <div class="flex  justify-center items-center m-8 ...  w-1/1 h-full">
+        <img src="img/x-logo-fill.svg" alt="X" class="  h-96">
+    </div>
+    <div class="w-1/2">
+        <h1 class="text-7xl font-bold">Ça se passe maintenant</h1>
+        <h2 class="text-4xl mt-10 font-bold">Inscrivez-vous.</h2>
+        <form class="mt-8 space-y-4">
+            <button class="border border-black rounded-full font-bold py-2 w-80 flex items-center justify-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" class="w-6 h-6 mr-2"> S'inscrire avec Google
+            </button>
+            <button class="border border-black rounded-full py-2 font-bold w-80 flex items-center justify-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" class="w-6 h-6 mr-2"> S'inscrire avec Apple
+            </button>
+            <div class="flex items-center my-4 w-80">
+                <div class="flex-grow border-t border-gray-500"></div>
+                <span class="mx-4 font-bold">OU</span>
+                <div class="flex-grow border-t border-gray-500"></div>
+            </div>
+            <button id="bouton-creer-compte" class="bg-black text-white font-bold rounded-full py-2 w-80">
+                Créer un compte
+            </button>
+            <div class="w-full">
+                <p class="text-xs">
+                    En vous inscrivant ici, vous acceptez les
+                    <a href="#" class="text-blue-500 underline">conditions d'utilisation</a>.
+                </p>
+                <p class="text-xs">
+                    Et la
+                    <a href="#" class="text-blue-500 underline">politique de confidentialité</a>.
+                </p>
+                <p class="text-xs">
+                    Notamment l'
+                    <a href="#" class="text-blue-500 underline">utilisation des cookies</a>.
+                </p>
+            </div>
+        </form>
+        <div class="mt-20 ">
+            <h3 class="text-lg font-bold">Vous avez déjà un compte ?</h3>
+            <button id="bouton-connexion" class="border border-black rounded-full mt-5 py-2 w-80 flex items-center justify-center">
+                <p class="font-bold">Se connecter</p>
+            </button>
+            <button class="font-bold border border-black rounded-full py-2 mt-5 w-80 flex items-center justify-center">
+                <img src="img/images.png" class="w-6 h-6 mr-2"> Télécharger Grok
+            </button>
+        </div>
+    </div>
+</section>
+
+<div class="mt-10" id="pied-de-page-accueil">
+    <footer class="flex flex-wrap mt-10 justify-center w-full">
+        <div class="flex flex-wrap justify-center w-full mb-5">
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">A propos</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Télécharger l'application x</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Grok</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Centre d'assistances</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Conditions d'utilisation</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Politique de confidentialité</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Accessibilité</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Sécurité</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Carrières</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Publicité</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Développeurs</a>
+        </div>
+        <div class="flex flex-wrap justify-center w-full">
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Retour</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Nous contacter</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">FAQ</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Blog</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Événements</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Soutien</a>
+             <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">Événements</a>
+            <a href="#" class="text-xs m-1 pr-2 border-r border-black last:border-0">x corps@2025</a>
+        </div>
+    </footer>
+</div>
